@@ -1,0 +1,8 @@
+[
+ {"id":"S02-001","boardNo":"2.1","frameName":"2.1 설정","group":"2 설정","severity":"중간",
+  "text":[{"row":"4번 행 둘째 줄","op":"추가","before":"","after":"• 저장에 실패하면 입력값을 그대로 두고 「저장하지 못했습니다. 다시 시도해 주세요.」를 표시한다"}],
+  "screen":["설정 화면 위에 저장 실패 안내 상자를 띄운 그림 추가"],"decision":""},
+ {"id":"S02-002","boardNo":"2.1-mobile","frameName":"2.1-mobile 설정","group":"2 설정",
+  "text":[{"row":"1번 행 둘째 줄","op":"삭제","before":"• 화면 아래 고정 버튼 영역은 기존과 같다","after":""}],
+  "screen":[],"decision":""}
+]
